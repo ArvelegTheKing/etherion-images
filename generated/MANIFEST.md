@@ -43,6 +43,10 @@
 | generated/drafts/craft/strelnik/luki_raw | 2 | 3.6 | Черновики: запасные фоны кузни, сырые луки, кандидат | reports/craft-unify/source/strelnik_items/luki_raw |
 | generated/drafts/craft/strelnik/candidates | 1 | 0.1 | Черновики: запасные фоны кузни, сырые луки, кандидат | reports/craft-unify/source/strelnik_items/candidates |
 | generated/craft/enchant | 1 | 0.0 | Мини-игра зачарования: фоны, предметы, руны | reports/enchant-craft/source |
+| generated/siege/assets_yardhall (только *_yard2_*) | 56 | 10.5 | Осада: декор двора v2 от Lex (прозрачный), 7 стран × 8 предметов: конюшня, кузня, донжон, крыльцо, амбар, караульня, навес, телега | reports/siege-rework/assets_yardhall/*_yard2_* |
+| generated/siege/source/dekor_v2_dec22 | 7 | 16.7 | Осада: исходные листы декора двора v2 от Lex (прозрачные), по стране | reports/siege-rework/source/dekor_v2_dec22 |
+| generated/siege/source/walls_v4_dec22 | 17 | 26.2 | Осада: листы стен и ворот от Lex 22.12 вечер (повторы наборов v3: w0–w8 на белом, w9–w16 прозрачные) | reports/siege-rework/source/walls_v4_dec22 |
+| generated/siege/web | 345 | 8.4 | Осада: готовые картинки сборки (webp), их грузит siege_castle_v4_9.html по ссылке вместо вшитых | reports/siege-rework/build (tools/externalize.py) |
 
 ## Файлы
 
@@ -1014,3 +1018,98 @@
 - reports/craft-unify/source/strelnik_items/luki_raw/silverwood_heart.png — same as craft/strelnik/items/silverwood_heart.png
 - reports/craft-unify/source/strelnik_items/luki_raw/sinew.png — same as craft/strelnik/items/sinew.png
 - reports/craft-unify/source/strelnik_items/luki_raw/steel_fittings.png — same as craft/strelnik/items/steel_fittings.png
+
+## Добавлено 22.12.2026 вечером (осада v4.8–v4.9)
+
+### generated/siege/assets_yardhall — *_yard2_*
+
+- elarin_yard2_0.png
+- elarin_yard2_1.png
+- elarin_yard2_2.png
+- elarin_yard2_3.png
+- elarin_yard2_4.png
+- elarin_yard2_5.png
+- elarin_yard2_6.png
+- elarin_yard2_7.png
+- eratea_yard2_0.png
+- eratea_yard2_1.png
+- eratea_yard2_2.png
+- eratea_yard2_3.png
+- eratea_yard2_4.png
+- eratea_yard2_5.png
+- eratea_yard2_6.png
+- eratea_yard2_7.png
+- karangor_yard2_0.png
+- karangor_yard2_1.png
+- karangor_yard2_2.png
+- karangor_yard2_3.png
+- karangor_yard2_4.png
+- karangor_yard2_5.png
+- karangor_yard2_6.png
+- karangor_yard2_7.png
+- rivenor_yard2_0.png
+- rivenor_yard2_1.png
+- rivenor_yard2_2.png
+- rivenor_yard2_3.png
+- rivenor_yard2_4.png
+- rivenor_yard2_5.png
+- rivenor_yard2_6.png
+- rivenor_yard2_7.png
+- tarkash_yard2_0.png
+- tarkash_yard2_1.png
+- tarkash_yard2_2.png
+- tarkash_yard2_3.png
+- tarkash_yard2_4.png
+- tarkash_yard2_5.png
+- tarkash_yard2_6.png
+- tarkash_yard2_7.png
+- valmark_yard2_0.png
+- valmark_yard2_1.png
+- valmark_yard2_2.png
+- valmark_yard2_3.png
+- valmark_yard2_4.png
+- valmark_yard2_5.png
+- valmark_yard2_6.png
+- valmark_yard2_7.png
+- verdan_yard2_0.png
+- verdan_yard2_1.png
+- verdan_yard2_2.png
+- verdan_yard2_3.png
+- verdan_yard2_4.png
+- verdan_yard2_5.png
+- verdan_yard2_6.png
+- verdan_yard2_7.png
+
+### generated/siege/source/dekor_v2_dec22
+
+- elarin_yard2.png
+- eratea_yard2.png
+- karangor_yard2.png
+- rivenor_yard2.png
+- tarkash_yard2.png
+- valmark_yard2.png
+- verdan_yard2.png
+
+### generated/siege/source/walls_v4_dec22
+
+- w0.png
+- w1.png
+- w10.png
+- w11.png
+- w12.png
+- w13.png
+- w14.png
+- w15.png
+- w16.png
+- w2.png
+- w3.png
+- w4.png
+- w5.png
+- w6.png
+- w7.png
+- w8.png
+- w9.png
+
+### generated/siege/web
+
+- 345 файлов webp: assets/ (общие картинки), kit/, kit2/, yh/, hq/ по странам — те же, что были вшиты в v4.8

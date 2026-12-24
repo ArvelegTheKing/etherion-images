@@ -1,2 +1,6 @@
 Sound effects: "Fantasy Ambient Sound Effects Pack (CC0)" by essencescape (itch.io), CC0 1.0 Public Domain.
 Cut, leveled and converted to MP3 for Chronicles of Etherion.
+
+Additional sounds from Freesound.org, each released under CC0 1.0 (Creative Commons Zero):
+alch_boil_*, anvil, chest_*, chop_wood_*, coins_*, cork_*, dice_*, drink_*, fireball_*, grindstone_*, hammer_metal_*,
+page_*, sizzle, steam_hiss, ui_click, war_drums, war_horn_*. bellows_synth_* are synthesized for this game.

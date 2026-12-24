@@ -1,1 +1,670 @@
-{"amb_battle": {"d": 30.02, "loop": true}, "amb_battle_far": {"d": 30.02, "loop": true}, "amb_birds": {"d": 30.02, "loop": true}, "amb_cave": {"d": 30.02, "loop": true}, "amb_cave_creepy": {"d": 30.02, "loop": true}, "amb_cave_drips": {"d": 30.02, "loop": true}, "amb_cave_whispers": {"d": 30.02, "loop": true}, "amb_cave_wind": {"d": 30.02, "loop": true}, "amb_crickets": {"d": 30.02, "loop": true}, "amb_desert_night": {"d": 30.02, "loop": true}, "amb_downpour": {"d": 30.02, "loop": true}, "amb_forest": {"d": 30.02, "loop": true}, "amb_forest_2": {"d": 30.02, "loop": true}, "amb_forest_rain": {"d": 30.02, "loop": true}, "amb_lake": {"d": 30.02, "loop": true}, "amb_lake_wind": {"d": 30.02, "loop": true}, "amb_night": {"d": 30.02, "loop": true}, "amb_rain": {"d": 30.02, "loop": true}, "amb_river": {"d": 30.02, "loop": true}, "amb_sea": {"d": 30.02, "loop": true}, "amb_siege_engines": {"d": 20.04, "loop": true}, "arrow_hit_1": {"d": 0.22, "loop": false}, "arrow_hit_2": {"d": 0.22, "loop": false}, "arrow_hit_armor": {"d": 0.24, "loop": false}, "arrow_hit_flesh": {"d": 0.36, "loop": false}, "arrow_hit_wood": {"d": 0.58, "loop": false}, "battle_cry_1": {"d": 2.28, "loop": false}, "battle_cry_2": {"d": 1.68, "loop": false}, "blade_scrape": {"d": 0.6, "loop": false}, "block_shield_1": {"d": 0.41, "loop": false}, "block_shield_2": {"d": 0.38, "loop": false}, "block_shield_3": {"d": 0.38, "loop": false}, "block_sword_1": {"d": 0.43, "loop": false}, "block_sword_2": {"d": 0.38, "loop": false}, "block_sword_3": {"d": 0.36, "loop": false}, "body_fall_1": {"d": 1.1, "loop": false}, "body_fall_3": {"d": 0.53, "loop": false}, "body_fall_many": {"d": 2.21, "loop": false}, "bow_draw": {"d": 1.06, "loop": false}, "bow_fire_1": {"d": 0.58, "loop": false}, "bow_fire_2": {"d": 0.41, "loop": false}, "crit": {"d": 3.41, "loop": false}, "crossbow_fire": {"d": 0.48, "loop": false}, "crossbow_load": {"d": 0.29, "loop": false}, "dig_shovel": {"d": 0.72, "loop": false}, "dragon_1": {"d": 3.6, "loop": false}, "dragon_2": {"d": 1.9, "loop": false}, "dragon_3": {"d": 1.42, "loop": false}, "dragon_4": {"d": 3.22, "loop": false}, "dragon_5": {"d": 2.74, "loop": false}, "dragon_6": {"d": 2.11, "loop": false}, "grunt_1": {"d": 0.46, "loop": false}, "hit_armor_1": {"d": 0.43, "loop": false}, "hit_armor_2": {"d": 0.29, "loop": false}, "hit_axe_1": {"d": 0.22, "loop": false}, "hit_axe_2": {"d": 0.19, "loop": false}, "hit_dagger_1": {"d": 0.46, "loop": false}, "hit_dagger_2": {"d": 0.48, "loop": false}, "hit_fist_1": {"d": 0.41, "loop": false}, "hit_fist_2": {"d": 0.38, "loop": false}, "hit_fist_3": {"d": 0.79, "loop": false}, "hit_flesh_1": {"d": 0.31, "loop": false}, "hit_flesh_2": {"d": 0.34, "loop": false}, "hit_heavy_1": {"d": 0.31, "loop": false}, "hit_heavy_2": {"d": 0.43, "loop": false}, "hit_heavy_3": {"d": 0.38, "loop": false}, "hit_staff_2": {"d": 0.29, "loop": false}, "hit_sword_1": {"d": 0.48, "loop": false}, "hit_sword_2": {"d": 0.5, "loop": false}, "hit_sword_3": {"d": 0.43, "loop": false}, "hit_sword_4": {"d": 0.38, "loop": false}, "hit_wood_1": {"d": 0.41, "loop": false}, "hit_wood_2": {"d": 0.46, "loop": false}, "horse_breath": {"d": 2.45, "loop": false}, "horse_neigh_1": {"d": 1.15, "loop": false}, "horse_neigh_2": {"d": 2.02, "loop": false}, "horse_pass": {"d": 5.02, "loop": false}, "horse_snort": {"d": 0.6, "loop": false}, "hurt_1": {"d": 0.46, "loop": false}, "hurt_2": {"d": 1.08, "loop": false}, "hurt_3": {"d": 1.42, "loop": false}, "kill": {"d": 3.41, "loop": false}, "laugh": {"d": 1.32, "loop": false}, "miss_1": {"d": 0.31, "loop": false}, "miss_2": {"d": 0.34, "loop": false}, "miss_3": {"d": 0.22, "loop": false}, "scream_f_1": {"d": 2.14, "loop": false}, "scream_f_2": {"d": 2.76, "loop": false}, "scream_m": {"d": 1.2, "loop": false}, "surprise": {"d": 0.43, "loop": false}, "sword_draw": {"d": 0.74, "loop": false}, "volley_draw": {"d": 1.27, "loop": false}, "volley_fire": {"d": 0.94, "loop": false}, "volley_hit": {"d": 3.67, "loop": false}, "dice_3": {"d": 0.7, "loop": false}, "fireball_1": {"d": 0.84, "loop": false}, "drink_2": {"d": 2.35, "loop": false}, "war_horn_1": {"d": 4.27, "loop": false}, "drink_1": {"d": 2.04, "loop": false}, "coins_2": {"d": 1.37, "loop": false}, "alch_boil_1": {"d": 1.73, "loop": true}, "cork_1": {"d": 2.04, "loop": false}, "ui_click": {"d": 0.19, "loop": false}, "hammer_metal_2": {"d": 1.06, "loop": false}, "page_2": {"d": 1.75, "loop": false}, "hammer_metal_1": {"d": 0.36, "loop": false}, "chop_wood_3": {"d": 1.06, "loop": false}, "chest_1": {"d": 1.82, "loop": false}, "cork_2": {"d": 0.29, "loop": false}, "dice_1": {"d": 0.48, "loop": false}, "grindstone_1": {"d": 8.04, "loop": true}, "chest_2": {"d": 0.89, "loop": false}, "page_1": {"d": 0.46, "loop": false}, "war_drums": {"d": 8.3, "loop": true}, "chop_wood_2": {"d": 1.3, "loop": false}, "grindstone_2": {"d": 6.02, "loop": true}, "war_horn_2": {"d": 7.03, "loop": false}, "alch_boil_2": {"d": 10.03, "loop": true}, "chop_wood_1": {"d": 0.24, "loop": false}, "fireball_2": {"d": 1.82, "loop": false}, "sizzle": {"d": 9.24, "loop": true}, "anvil": {"d": 0.43, "loop": false}, "coins_1": {"d": 2.9, "loop": false}, "bellows_synth_1": {"d": 2.09, "loop": false}, "bellows_synth_2": {"d": 2.3, "loop": false}, "steam_hiss": {"d": 1.51, "loop": false}, "dice_2": {"d": 1.03, "loop": false}, "coins_3": {"d": 0.36, "loop": false}}
+{
+ "alch_boil_1": {
+  "d": 1.73,
+  "loop": true
+ },
+ "alch_boil_2": {
+  "d": 10.03,
+  "loop": true
+ },
+ "alch_bubble": {
+  "d": 2.48
+ },
+ "alch_fizz": {
+  "d": 2.48
+ },
+ "ale_pour": {
+  "d": 1.64
+ },
+ "amb_battle": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_battle_far": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_birds": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_cave": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_cave_creepy": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_cave_drips": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_cave_of": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_cave_whispers": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_cave_wind": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_crickets": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_desert": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_desert_night": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_downpour": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_forest": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_forest_2": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_forest_of": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_forest_rain": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_inn": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_lake": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_lake_night": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_lake_wind": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_mountain_of": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_night": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_night_of": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_rain": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_river": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_river_of": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_sea": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_sea_of": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_siege_engines": {
+  "d": 20.04,
+  "loop": true
+ },
+ "amb_snow_night": {
+  "d": 10.5,
+  "loop": true
+ },
+ "amb_steppe": {
+  "d": 10.5,
+  "loop": true
+ },
+ "anvil": {
+  "d": 0.43,
+  "loop": false
+ },
+ "anvil_of_1": {
+  "d": 2.48
+ },
+ "anvil_of_2": {
+  "d": 0.68
+ },
+ "anvil_of_3": {
+  "d": 2.48
+ },
+ "arrow_hit_1": {
+  "d": 0.22,
+  "loop": false
+ },
+ "arrow_hit_2": {
+  "d": 0.22,
+  "loop": false
+ },
+ "arrow_hit_armor": {
+  "d": 0.24,
+  "loop": false
+ },
+ "arrow_hit_flesh": {
+  "d": 0.36,
+  "loop": false
+ },
+ "arrow_hit_wood": {
+  "d": 0.58,
+  "loop": false
+ },
+ "battle_cry_1": {
+  "d": 2.28,
+  "loop": false
+ },
+ "battle_cry_2": {
+  "d": 1.68,
+  "loop": false
+ },
+ "bellows_of": {
+  "d": 0.71
+ },
+ "bellows_synth_1": {
+  "d": 2.09,
+  "loop": false
+ },
+ "bellows_synth_2": {
+  "d": 2.3,
+  "loop": false
+ },
+ "blade_scrape": {
+  "d": 0.6,
+  "loop": false
+ },
+ "blade_slate": {
+  "d": 2.48
+ },
+ "blades_clash_1": {
+  "d": 2.48
+ },
+ "blades_clash_2": {
+  "d": 2.56
+ },
+ "block_shield_1": {
+  "d": 0.41,
+  "loop": false
+ },
+ "block_shield_2": {
+  "d": 0.38,
+  "loop": false
+ },
+ "block_shield_3": {
+  "d": 0.38,
+  "loop": false
+ },
+ "block_sword_1": {
+  "d": 0.43,
+  "loop": false
+ },
+ "block_sword_2": {
+  "d": 0.38,
+  "loop": false
+ },
+ "block_sword_3": {
+  "d": 0.36,
+  "loop": false
+ },
+ "body_fall_1": {
+  "d": 1.1,
+  "loop": false
+ },
+ "body_fall_3": {
+  "d": 0.53,
+  "loop": false
+ },
+ "body_fall_many": {
+  "d": 2.21,
+  "loop": false
+ },
+ "bow_draw": {
+  "d": 1.06,
+  "loop": false
+ },
+ "bow_fire_1": {
+  "d": 0.58,
+  "loop": false
+ },
+ "bow_fire_2": {
+  "d": 0.41,
+  "loop": false
+ },
+ "chest_1": {
+  "d": 1.82,
+  "loop": false
+ },
+ "chest_2": {
+  "d": 0.89,
+  "loop": false
+ },
+ "chest_creak": {
+  "d": 1.84
+ },
+ "chop_wood_1": {
+  "d": 0.24,
+  "loop": false
+ },
+ "chop_wood_2": {
+  "d": 1.3,
+  "loop": false
+ },
+ "chop_wood_3": {
+  "d": 1.06,
+  "loop": false
+ },
+ "coins_1": {
+  "d": 2.9,
+  "loop": false
+ },
+ "coins_2": {
+  "d": 1.37,
+  "loop": false
+ },
+ "coins_3": {
+  "d": 0.36,
+  "loop": false
+ },
+ "coins_stone": {
+  "d": 2.23
+ },
+ "cork_1": {
+  "d": 2.04,
+  "loop": false
+ },
+ "cork_2": {
+  "d": 0.29,
+  "loop": false
+ },
+ "crit": {
+  "d": 3.41,
+  "loop": false
+ },
+ "crossbow_fire": {
+  "d": 0.48,
+  "loop": false
+ },
+ "crossbow_load": {
+  "d": 0.29,
+  "loop": false
+ },
+ "crowd_angry": {
+  "d": 2.06
+ },
+ "dice_1": {
+  "d": 0.48,
+  "loop": false
+ },
+ "dice_2": {
+  "d": 1.03,
+  "loop": false
+ },
+ "dice_3": {
+  "d": 0.7,
+  "loop": false
+ },
+ "dig_shovel": {
+  "d": 0.72,
+  "loop": false
+ },
+ "door_creak": {
+  "d": 1.97
+ },
+ "dragon_1": {
+  "d": 3.6,
+  "loop": false
+ },
+ "dragon_2": {
+  "d": 1.9,
+  "loop": false
+ },
+ "dragon_3": {
+  "d": 1.42,
+  "loop": false
+ },
+ "dragon_4": {
+  "d": 3.22,
+  "loop": false
+ },
+ "dragon_5": {
+  "d": 2.74,
+  "loop": false
+ },
+ "dragon_6": {
+  "d": 2.11,
+  "loop": false
+ },
+ "drink_1": {
+  "d": 2.04,
+  "loop": false
+ },
+ "drink_2": {
+  "d": 2.35,
+  "loop": false
+ },
+ "fire_sparks": {
+  "d": 1.97
+ },
+ "fireball_1": {
+  "d": 0.84,
+  "loop": false
+ },
+ "fireball_2": {
+  "d": 1.82,
+  "loop": false
+ },
+ "forge_fire": {
+  "d": 10.5,
+  "loop": true
+ },
+ "forge_ignite": {
+  "d": 1.36
+ },
+ "forge_ring": {
+  "d": 2.48
+ },
+ "grind_stone": {
+  "d": 2.41
+ },
+ "grindstone_1": {
+  "d": 8.04,
+  "loop": true
+ },
+ "grindstone_2": {
+  "d": 6.02,
+  "loop": true
+ },
+ "grunt_1": {
+  "d": 0.46,
+  "loop": false
+ },
+ "hammer_metal_1": {
+  "d": 0.36,
+  "loop": false
+ },
+ "hammer_metal_2": {
+  "d": 1.06,
+  "loop": false
+ },
+ "hit_armor_1": {
+  "d": 0.43,
+  "loop": false
+ },
+ "hit_armor_2": {
+  "d": 0.29,
+  "loop": false
+ },
+ "hit_axe_1": {
+  "d": 0.22,
+  "loop": false
+ },
+ "hit_axe_2": {
+  "d": 0.19,
+  "loop": false
+ },
+ "hit_dagger_1": {
+  "d": 0.46,
+  "loop": false
+ },
+ "hit_dagger_2": {
+  "d": 0.48,
+  "loop": false
+ },
+ "hit_fist_1": {
+  "d": 0.41,
+  "loop": false
+ },
+ "hit_fist_2": {
+  "d": 0.38,
+  "loop": false
+ },
+ "hit_fist_3": {
+  "d": 0.79,
+  "loop": false
+ },
+ "hit_flesh_1": {
+  "d": 0.31,
+  "loop": false
+ },
+ "hit_flesh_2": {
+  "d": 0.34,
+  "loop": false
+ },
+ "hit_heavy_1": {
+  "d": 0.31,
+  "loop": false
+ },
+ "hit_heavy_2": {
+  "d": 0.43,
+  "loop": false
+ },
+ "hit_heavy_3": {
+  "d": 0.38,
+  "loop": false
+ },
+ "hit_staff_2": {
+  "d": 0.29,
+  "loop": false
+ },
+ "hit_sword_1": {
+  "d": 0.48,
+  "loop": false
+ },
+ "hit_sword_2": {
+  "d": 0.5,
+  "loop": false
+ },
+ "hit_sword_3": {
+  "d": 0.43,
+  "loop": false
+ },
+ "hit_sword_4": {
+  "d": 0.38,
+  "loop": false
+ },
+ "hit_wood_1": {
+  "d": 0.41,
+  "loop": false
+ },
+ "hit_wood_2": {
+  "d": 0.46,
+  "loop": false
+ },
+ "horse_breath": {
+  "d": 2.45,
+  "loop": false
+ },
+ "horse_gallop": {
+  "d": 2.4
+ },
+ "horse_neigh_1": {
+  "d": 1.15,
+  "loop": false
+ },
+ "horse_neigh_2": {
+  "d": 2.02,
+  "loop": false
+ },
+ "horse_pass": {
+  "d": 5.02,
+  "loop": false
+ },
+ "horse_snort": {
+  "d": 0.6,
+  "loop": false
+ },
+ "hurt_1": {
+  "d": 0.46,
+  "loop": false
+ },
+ "hurt_2": {
+  "d": 1.08,
+  "loop": false
+ },
+ "hurt_3": {
+  "d": 1.42,
+  "loop": false
+ },
+ "kill": {
+  "d": 3.41,
+  "loop": false
+ },
+ "knife_chop": {
+  "d": 2.04
+ },
+ "ladle_stir": {
+  "d": 2.38
+ },
+ "laugh": {
+  "d": 1.32,
+  "loop": false
+ },
+ "lid_steam": {
+  "d": 1.62
+ },
+ "miss_1": {
+  "d": 0.31,
+  "loop": false
+ },
+ "miss_2": {
+  "d": 0.34,
+  "loop": false
+ },
+ "miss_3": {
+  "d": 0.22,
+  "loop": false
+ },
+ "mortar": {
+  "d": 10.5,
+  "loop": true
+ },
+ "page_1": {
+  "d": 0.46,
+  "loop": false
+ },
+ "page_2": {
+  "d": 1.75,
+  "loop": false
+ },
+ "pan_sizzle": {
+  "d": 2.48
+ },
+ "pot_boil": {
+  "d": 10.5,
+  "loop": true
+ },
+ "pot_simmer": {
+  "d": 10.5,
+  "loop": true
+ },
+ "pot_steam": {
+  "d": 2.48
+ },
+ "quench": {
+  "d": 2.48
+ },
+ "scream_f_1": {
+  "d": 2.14,
+  "loop": false
+ },
+ "scream_f_2": {
+  "d": 2.76,
+  "loop": false
+ },
+ "scream_m": {
+  "d": 1.2,
+  "loop": false
+ },
+ "siege_drums": {
+  "d": 10.5,
+  "loop": true
+ },
+ "sizzle": {
+  "d": 9.24,
+  "loop": true
+ },
+ "steam_hiss": {
+  "d": 1.51,
+  "loop": false
+ },
+ "surprise": {
+  "d": 0.43,
+  "loop": false
+ },
+ "sword_armor": {
+  "d": 1.08
+ },
+ "sword_draw": {
+  "d": 1.76
+ },
+ "sword_sheathe": {
+  "d": 2.21
+ },
+ "thunder_far": {
+  "d": 2.19
+ },
+ "ui_click": {
+  "d": 0.19,
+  "loop": false
+ },
+ "uncork": {
+  "d": 0.47
+ },
+ "vials": {
+  "d": 2.47
+ },
+ "volley_draw": {
+  "d": 1.27,
+  "loop": false
+ },
+ "volley_fire": {
+  "d": 0.94,
+  "loop": false
+ },
+ "volley_hit": {
+  "d": 3.67,
+  "loop": false
+ },
+ "war_drums": {
+  "d": 8.3,
+  "loop": true
+ },
+ "war_horn_1": {
+  "d": 4.27,
+  "loop": false
+ },
+ "war_horn_2": {
+  "d": 7.03,
+  "loop": false
+ },
+ "wind_after_battle": {
+  "d": 2.28
+ }
+}

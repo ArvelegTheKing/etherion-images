@@ -113,6 +113,10 @@
   "loop": true
  },
  "amb_rain": {
+  "d": 30.02,
+  "loop": true
+ },
+ "amb_rain_of": {
   "d": 10.5,
   "loop": true
  },
@@ -622,6 +626,10 @@
   "d": 1.08
  },
  "sword_draw": {
+  "d": 0.74,
+  "loop": false
+ },
+ "sword_draw_of": {
   "d": 1.76
  },
  "sword_sheathe": {

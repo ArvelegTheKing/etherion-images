@@ -15,6 +15,7 @@
 | ui/ | меню, иконки, слоты, умения | menu_, ui_, slot_, skill_, perk_, act_, res_, result_, scroll*, order_, eat_, craft_, banner_ |
 | games/ | мини-игры и таверна | game_, polk_, tav_ |
 | heraldry/ | гербы и арты стран | coa_, aud_ |
+| covers/ | обложки книг (превью постов Patreon в Discord) | cover_ |
 | generated/ | осада, звуки | — |
 
 Рядом с PNG/JPG лежит WebP-копия `имя.png.webp`.

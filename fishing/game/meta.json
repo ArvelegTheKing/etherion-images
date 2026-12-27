@@ -1,0 +1,149 @@
+{
+ "bg_river_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.508
+ },
+ "bg_river_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "bg_fast_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.501
+ },
+ "bg_fast_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "bg_lake_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.593
+ },
+ "bg_lake_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "bg_sea_west_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.501
+ },
+ "bg_sea_west_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "bg_sea_south_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.497
+ },
+ "bg_sea_south_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "ship_rail": {
+  "w": 1054,
+  "h": 662,
+  "x": 0,
+  "y": 62
+ },
+ "rod_straight": {
+  "w": 728,
+  "h": 760,
+  "tip": [
+   4,
+   6
+  ],
+  "butt": [
+   723,
+   732
+  ]
+ },
+ "rod_bend": {
+  "w": 670,
+  "h": 760,
+  "tip": [
+   5,
+   6
+  ],
+  "butt": [
+   665,
+   737
+  ]
+ },
+ "rod_bend_strong": {
+  "w": 718,
+  "h": 760,
+  "tip": [
+   4,
+   109
+  ],
+  "butt": [
+   713,
+   746
+  ]
+ },
+ "float_calm": {
+  "w": 256,
+  "h": 177
+ },
+ "float_bite": {
+  "w": 256,
+  "h": 140
+ },
+ "shadow_small": {
+  "w": 420,
+  "h": 261
+ },
+ "shadow_medium": {
+  "w": 420,
+  "h": 268
+ },
+ "shadow_large": {
+  "w": 420,
+  "h": 265
+ },
+ "splash": {
+  "w": 420,
+  "h": 356
+ },
+ "ripple": {
+  "w": 420,
+  "h": 419
+ },
+ "fish_seld": {
+  "w": 357,
+  "h": 360
+ },
+ "fish_sardina": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_okun": {
+  "w": 346,
+  "h": 360
+ },
+ "fish_treska": {
+  "w": 351,
+  "h": 360
+ },
+ "fish_karp": {
+  "w": 356,
+  "h": 360
+ },
+ "fish_som": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_osetr": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_tunets": {
+  "w": 351,
+  "h": 360
+ }
+}

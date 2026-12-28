@@ -176,7 +176,8 @@
  },
  "bg_underlake_water": {
   "w": 1280,
-  "h": 720
+  "h": 720,
+  "src_horizon": 0.31
  },
  "bg_ice_river_water": {
   "w": 1280,

@@ -290,5 +290,18 @@
   "w": 511,
   "h": 518,
   "inner": 0.797
+ },
+ "bg_under_river_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.5
+ },
+ "bg_under_river_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "fish_podkamen": {
+  "w": 640,
+  "h": 247
  }
 }

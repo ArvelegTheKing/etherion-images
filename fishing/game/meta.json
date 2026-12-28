@@ -145,5 +145,150 @@
  "fish_tunets": {
   "w": 351,
   "h": 360
+ },
+ "bg_swamp_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.508
+ },
+ "bg_swamp_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "bg_ice_river_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.497
+ },
+ "bg_grez_night_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.499
+ },
+ "bg_grez_night_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "bg_underlake_top": {
+  "w": 1280,
+  "h": 720,
+  "horizon": 0.499
+ },
+ "bg_underlake_water": {
+  "w": 1280,
+  "h": 720
+ },
+ "bg_ice_river_water": {
+  "w": 1280,
+  "h": 720,
+  "hole": [
+   600,
+   538
+  ],
+  "hole_r": [
+   167,
+   57
+  ]
+ },
+ "fish_plotva": {
+  "w": 345,
+  "h": 360
+ },
+ "fish_karas": {
+  "w": 348,
+  "h": 360
+ },
+ "fish_vyun": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_stavrida": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_lesch": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_lin": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_harius": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_forel": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_kefal": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_barabulka": {
+  "w": 356,
+  "h": 360
+ },
+ "fish_schuka": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_nalim": {
+  "w": 349,
+  "h": 360
+ },
+ "fish_golets": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_ugor": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_mor_ugor": {
+  "w": 360,
+  "h": 360
+ },
+ "fish_svet_forel": {
+  "w": 640,
+  "h": 239
+ },
+ "fish_slepaya": {
+  "w": 640,
+  "h": 205
+ },
+ "fish_cherny_ugor": {
+  "w": 640,
+  "h": 138
+ },
+ "leap_karp": {
+  "w": 560,
+  "h": 495
+ },
+ "leap_som": {
+  "w": 560,
+  "h": 435
+ },
+ "leap_tunets": {
+  "w": 560,
+  "h": 456
+ },
+ "ui_button": {
+  "w": 600,
+  "h": 320
+ },
+ "ui_card": {
+  "w": 669,
+  "h": 900
+ },
+ "ui_rod_badge": {
+  "w": 256,
+  "h": 259
+ },
+ "ui_ring": {
+  "w": 511,
+  "h": 518,
+  "inner": 0.797
  }
 }
